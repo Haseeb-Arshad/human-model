@@ -1,0 +1,19 @@
+# This workspace also contains private corpora, model weights, histories,
+# credentials, evaluation outputs and large environments. Track only the
+# explicitly listed source and documentation files below.
+/*
+!/.gitignore
+!/README.md
+!/inkling-modal/
+/inkling-modal/*
+!/inkling-modal/README.md
+!/inkling-modal/RESULTS.md
+!/inkling-modal/inkling_v4.py
+!/inkling-modal/inkling_gui_v4.pyw
+!/inkling-modal/conversation_store.py
+!/inkling-modal/pdf_retrieval_v3.py
+!/inkling-modal/upload_adapters.py
+!/inkling-modal/make_test_pdf.py
+!/inkling-modal/test_pdf_retrieval.py
+!/inkling-modal/test_conversation_store.py
+!/inkling-modal/Open Inkling Assistant v4.bat
