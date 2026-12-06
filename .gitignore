@@ -8,6 +8,7 @@
 /inkling-modal/*
 !/inkling-modal/README.md
 !/inkling-modal/RESULTS.md
+!/inkling-modal/TRAINING.md
 !/inkling-modal/inkling_v4.py
 !/inkling-modal/inkling_gui_v4.pyw
 !/inkling-modal/conversation_store.py

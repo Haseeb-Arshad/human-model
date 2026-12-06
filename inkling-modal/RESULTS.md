@@ -2,7 +2,7 @@
 
 ## Provenance
 
-The book and tweet adapters were trained separately from different sources. The later book run used balanced samples from eight sources: 80 training chunks, with repetition for the shortest source, and 32 held-out chunks. It was not a full pass through every page of every book. The repository does not contain the datasets, adapter weights or a complete training recipe; preserve the private notebooks, manifests, checkpoints and training logs separately.
+The book and tweet adapters were trained separately from different sources. The later book run used balanced samples from eight sources: 80 training chunks, with repetition for the shortest source, and 32 held-out chunks. It was not a full pass through every page of every book. The repository does not contain the datasets or adapter weights. [TRAINING.md](TRAINING.md) documents the available evidence and remaining gaps.
 
 The v2, v3 and v4 Modal deployments are serving and interface revisions using the same saved adapters. They are not additional rounds of fine-tuning.
 
