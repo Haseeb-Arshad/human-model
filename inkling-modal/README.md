@@ -39,4 +39,4 @@ The model has a 4,096-token context and can omit older messages when they do not
 
 The deployment requests an L40S GPU, four CPU cores and 32 GiB of memory, with at most one worker and no minimum number of workers. It keeps a worker warm for up to 60 seconds after use, which can consume credits while idle. Check current Modal rates, available credits, usage limits, storage and network allowances before running. A workspace spend limit does not necessarily cap volume-storage charges; there is no guarantee of zero cost merely because the app scales to zero.
 
-Training provenance, test findings and known limitations are summarized in [RESULTS.md](RESULTS.md).
+See [TRAINING.md](TRAINING.md) for training provenance and [RESULTS.md](RESULTS.md) for test findings and limitations.
