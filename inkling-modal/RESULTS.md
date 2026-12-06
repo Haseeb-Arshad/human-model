@@ -22,7 +22,7 @@ An earlier multi-draft evaluation was an approximation of the public experiment:
 
 ## Follow-up work
 
-1. Make a verified independent backup of both adapters and the private training/evaluation artifacts.
+1. The independent private backup of the two adapters and available training/evaluation artifacts was uploaded with matching per-file SHA-256 checksums. Test a full download and restore on a drive with sufficient space.
 2. Run a larger held-out evaluation with matched prompts and blind human review for naturalness, factual fidelity and long-form quality.
 3. Measure repeated cold starts, warm latency and actual resource usage before claiming a reliable speedup or per-request cost.
 4. Improve full-document coverage, scanned-PDF OCR and conversation-context handling without presenting sampled passages as an exhaustive summary.
